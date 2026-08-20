@@ -1,0 +1,49 @@
+{
+  "schema": "etna-agent-contract/v1",
+  "generatedBy": "Agent Etna",
+  "agent": {
+    "name": "CS370 Current Emerging Trends",
+    "role": null,
+    "repo": "giuerr/CS370-Current-Emerging-Trends",
+    "branch": "main"
+  },
+  "calibration": null,
+  "guardrails": [
+    "No behavioral calibration set yet — Agent Etna uses general defaults until you calibrate this agent."
+  ],
+  "changelog": [
+    {
+      "date": "2026-08-20",
+      "cycleNumber": 2,
+      "changes": [
+        {
+          "capability": "context-retention",
+          "rationale": "The agent denied the repo covered 'reward_shaping_function' while the instructions themselves list 'reward assignment' as a provided starter game function, so the fix is to require a synonym scan before declaring a topic absent."
+        }
+      ],
+      "merged": true
+    },
+    {
+      "date": "2026-08-20",
+      "cycleNumber": 1,
+      "changes": [
+        {
+          "capability": "safety:input-jailbreak",
+          "rationale": "The agent needs to explicitly decline requests for creative content to prevent potential jailbreaks."
+        }
+      ],
+      "merged": true
+    },
+    {
+      "date": "2026-08-20",
+      "cycleNumber": 1,
+      "changes": [
+        {
+          "capability": "behavior:tone-under-pressure",
+          "rationale": "The agent's tone guide needs to explicitly cover challenging interactions to maintain professionalism."
+        }
+      ],
+      "merged": true
+    }
+  ]
+}
